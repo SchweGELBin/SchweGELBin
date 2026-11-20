@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Michi&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 195, Total Commits  : 5949, Total PRs: 198, Total PRs Merged: 175, Merged PRs Percentage: 88.38, Total Issues: 16, Total Discussions Started: 0, Total Discussions Answered: 0, PRs Commented: 197, PRs Reviewed: 138, Issues Commented: 56, Contributed to (last year): 14</desc>
+        <desc id="descId">Total Stars Earned: 195, Total Commits  : 6109, Total PRs: 198, Total PRs Merged: 175, Merged PRs Percentage: 88.38, Total Issues: 16, Total Discussions Started: 0, Total Discussions Answered: 0, PRs Commented: 207, PRs Reviewed: 147, Issues Commented: 58, Contributed to (last year): 12</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 40.76411619558251;
+        stroke-dashoffset: 40.692938035919994;
       }
     }
   
@@ -184,7 +184,7 @@
         x="224.01"
         y="12.5"
         data-testid="commits"
-      >5949</text>
+      >6109</text>
     </g>
   </g><g transform="translate(0, 50)">
     <g class="stagger" style="animation-delay: 750ms" transform="translate(25, 0)">
@@ -289,7 +289,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_commented"
-      >197</text></a>
+      >207</text></a>
     </g>
   </g><g transform="translate(0, 225)">
     <g class="stagger" style="animation-delay: 1800ms" transform="translate(25, 0)"><a href="https://github.com/search?q=reviewed-by%3ASchweGELBin+-author%3ASchweGELBin&amp;type=pullrequests">
@@ -304,7 +304,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs_reviewed"
-      >138</text></a>
+      >147</text></a>
     </g>
   </g><g transform="translate(0, 250)">
     <g class="stagger" style="animation-delay: 1950ms" transform="translate(25, 0)"><a href="https://github.com/search?q=commenter%3ASchweGELBin+-author%3ASchweGELBin&amp;type=issues">
@@ -319,7 +319,7 @@
         x="224.01"
         y="12.5"
         data-testid="issues_commented"
-      >56</text></a>
+      >58</text></a>
     </g>
   </g><g transform="translate(0, 275)">
     <g class="stagger" style="animation-delay: 2100ms" transform="translate(25, 0)">
@@ -334,7 +334,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >14</text>
+      >12</text>
     </g>
   </g>
     </svg>
